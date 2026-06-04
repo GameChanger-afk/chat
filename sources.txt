@@ -1,0 +1,9 @@
+C:\Code\chat\src\client\ChatClient.java
+C:\Code\chat\src\client\ObjectChatClient.java
+C:\Code\chat\src\common\model\Message.java
+C:\Code\chat\src\common\protocol\NetworkUtils.java
+C:\Code\chat\src\common\protocol\XmlUtils.java
+C:\Code\chat\src\server\ChatServer.java
+C:\Code\chat\src\server\ClientHandler.java
+C:\Code\chat\src\server\ObjectChatServer.java
+C:\Code\chat\src\server\ServerLogger.java
